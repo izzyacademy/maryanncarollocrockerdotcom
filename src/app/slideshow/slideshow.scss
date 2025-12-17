@@ -35,3 +35,31 @@
   opacity: 0.6;
 }
 
+
+.content {
+  width: 100%;
+  max-width: 900px;
+  line-height: 1.65;
+
+  h1 {
+    margin: 6px 0 6px;
+    font-size: clamp(1.6rem, 2.5vw, 2.3rem);
+  }
+
+  h2 {
+    margin: 0 0 18px;
+    font-weight: 500;
+    opacity: 0.85;
+    font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+  }
+
+  h3 {
+    margin: 22px 0 8px;
+    font-size: 1.2rem;
+  }
+
+  p {
+    margin: 0 0 14px;
+    font-size: 1.02rem;
+  }
+}
