@@ -1,1 +1,29 @@
-<p>slideshow works!</p>
+<main class="page">
+  <h1>Celebration of Life for Mary Ann Carollo Crocker</h1>
+  <nav>
+    <a routerLink="/">Home</a>
+    <span class="sep">|</span>
+    <a routerLink="/obituary">Obituary</a>
+  </nav>
+
+  <div class="video-wrap">
+    <iframe
+      class="video"
+      [src]="previewUrl"
+      allow="autoplay"
+      allowfullscreen
+      frameborder="0"
+      title="Celebration of Life for Mary Ann Carollo Crocker"
+    ></iframe>
+  </div>
+
+  <p class="actions">
+    <a [href]="downloadUrl" target="_blank" rel="noopener noreferrer">
+      Download the video
+    </a>
+  </p>
+
+  <p class="note">
+    If the video doesn’t auto-play, some browsers block autoplay with sound—click inside the video to start.
+  </p>
+</main>
