@@ -1,5 +1,9 @@
 # MaryAnnCarolloCrocker.com
 
+This GitHub repository contains the web application and code for the Celebration of Life, Love and Dedication website.
+
+Our cherished mother, Mary Ann Carollo Crocker, has gone to her eternal resting place to be with her heavenly Father. She departed this world peacefully on November 29, 2025, leaving behind a legacy of kindness, generosity, and unwavering love for her family and friends.
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.3.
 
 ## Development server
